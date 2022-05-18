@@ -3,13 +3,13 @@
 ### Time End: 16:00
 
 ### Members Present: 
-Alinn
-Allan
-Anya
-AP
-KC
-Paul
-Omar
+* Alinn
+* Allan
+* Anya
+* AP
+* KC
+* Paul
+* Omar
 
 ### Agenda: 
 * GitHub tour 
