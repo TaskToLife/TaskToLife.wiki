@@ -1,5 +1,5 @@
 ## Date: 5/18/2022
-### Time Start:15:18
+### Time Start: 15:18
 ### Time End: 16:00
 
 ### Members Present: 
@@ -12,11 +12,11 @@ Paul
 Omar
 
 ### Agenda: 
-GitHub tour 
-Specifications (adjustments, updates) 
-Brainstorming 
-Database to use 
-Firebase 
+* GitHub tour 
+* Specifications (adjustments, updates) 
+* Brainstorming 
+* Database to use 
+* Firebase 
 
 ### To Do (Next Two Weeks): 
 * User Stories -- KC
