@@ -1,4 +1,4 @@
-# Welcome to the GamBit wiki!
+# Welcome to the TaskToLife (TTL) wiki!
 
 ## Team Members
 * Kezziah Ayuno
