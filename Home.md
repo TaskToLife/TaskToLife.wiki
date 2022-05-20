@@ -7,6 +7,7 @@
 * Akshat Pandey
 * Alinn Martinez
 * Paul Bakshi
+* Evan Maloney
 
 ## Demo Video
 
