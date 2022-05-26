@@ -1,4 +1,4 @@
-# Welcome to the TaskToLife (TTL) wiki!
+# Hello. :-)
 
 We are team of undergraduate students from the University of Alberta with an aim to make a self-help app assisting with daily task completion. Our goal is motivate users to complete daily tasks and to think about the task to be done in the **moment** rather than planning too far ahead (resulting in possibly getting overwhelmed). This application is designed so that bigger tasks are broken up by day to day completion thus making a big (possibly, daunting task) more manageable. 
 
