@@ -9,12 +9,18 @@ Our hope is that this app helps individuals who have a tendency to procrastinate
 -- Kezziah Ayuno, Product Manager, 2022
 
 ## Team Members
+### Team Lead / Product Manager 
 * Kezziah Ayuno
+### Backend Lead / Team Lead on TaskToLifePython
 * Allan Ma
-* Omar Niazie
+### Database and Analytics Lead 
 * Akshat Pandey
+### Frontend-Design Lead
 * Alinn Martinez
+### Machine Learning Lead 
 * Paul Bakshi
+### Project Developers
+* Omar Niazie
 * Manpreet Singh
 * Evan Maloney
 
