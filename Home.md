@@ -17,9 +17,11 @@ Our hope is that this app helps individuals who have a tendency to procrastinate
 * Paul Bakshi
 * Evan Maloney
 
-## Demo Video
+## Demo 
 
-## Unresolved Issues / Notes
+## Unresolved Issues 
+
+## Updates
 
 
 
