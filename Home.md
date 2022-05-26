@@ -15,6 +15,7 @@ Our hope is that this app helps individuals who have a tendency to procrastinate
 * Akshat Pandey
 * Alinn Martinez
 * Paul Bakshi
+* Manpreet Singh
 * Evan Maloney
 
 ## Demo 
