@@ -1,0 +1,1 @@
+- Change hadFailed to int instead of Boolean value 
