@@ -95,12 +95,14 @@
 | **General** | |
 | User Story ID | US 03.01.01 |
 | Description | As a progress plant, I want to be able to grow as long as the player does at least one task a day. |
-| User Story ID | US 03.02.01 |
+| User Story ID | US 03.01.02 |
 | Description | As a progress plant, I want to be able to grow into a full grown plant by the end of the week. |
-| User Story ID | US 03.03.01 |
+| User Story ID | US 03.01.03 |
 | Description | As a progress plant, I want to be able to reset at the beginning of the week. |
-| User Story ID | US 03.04.01 |
+| User Story ID | US 03.01.04 |
 | Description | As a progress plant, I want to change what kind of plant I am every week. |
+| User Story ID | US 03.01.05 |
+| Description | As a progress plant, I want to be able to reset even if the user does not grow me completely by the end of the week. |
 
 # Search
 | Type | Description |
@@ -185,6 +187,8 @@
 | Description | Players should be able to regain their account through providing their username or email in order to reset their password (if they forgot it). |
 | User Story ID | US 08.01.05 |
 | Description | Players should be able to also log-in by linking their social media accounts to their TaskToLife profile (i.e., "Log-in with Facebook") |
+| User Story ID | US 08.01.06 |
+| Description | When a player installs the application for the first time, their account is automatically created (asking for them to generate a password and provide their email). |
 
 
 
