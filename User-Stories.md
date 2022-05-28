@@ -50,6 +50,8 @@
 | Description | As a player, I want to be able to apply dark mode to the color scheme I chose. |
 | User Story ID | US 01.01.23 |
 | Description | As a player, I want to be able to turn off specific or all notifications. |
+| User Story ID | US 01.01.24 |
+| Description | As a player, I want to be able to add a task to do. |
 | **Multiplayer** | |
 | User Story ID | US 01.02.01 |
 | Description | As a player, I want to be able to collaborate on both public and private tasks with my friends. |
