@@ -1,1 +1,1 @@
-TBA
+Database model: 
