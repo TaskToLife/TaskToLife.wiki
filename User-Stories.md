@@ -26,8 +26,6 @@
 | Description | As a player, I want to know if my friend request was accepted. |
 | User Story ID | US 01.01.12 |
 | Description | As a player, I want to be able to cancel friend requests. |
-| User Story ID | US 01.01.12 |
-| Description | As a player, I want to be able to see the list of people who want to friend me and also a list of people who I am waiting to be friended by. |
 | User Story ID | US 01.01.13 |
 | Description | As a player, I want to be able to view my task history in order to interact with it. |
 | User Story ID | US 01.01.14 |
@@ -52,6 +50,8 @@
 | Description | As a player, I want to be able to turn off specific or all notifications. |
 | User Story ID | US 01.01.24 |
 | Description | As a player, I want to be able to add a task to do. |
+| User Story ID | US 01.01.12 |
+| Description | As a player, I want to be able to see the list of people who want to friend me and also a list of people who I am waiting to be friended by. |# ## 
 | **Multiplayer** | |
 | User Story ID | US 01.02.01 |
 | Description | As a player, I want to be able to collaborate on both public and private tasks with my friends. |
