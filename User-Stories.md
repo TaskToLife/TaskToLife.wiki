@@ -52,6 +52,7 @@
 | Description | As a player, I want to be able to add a task to do. |
 | User Story ID | US 01.01.25 |
 | Description | As a player, I want to be able to see the list of people who want to friend me and also a list of people who I am waiting to be friended by. |
+
 | **Multiplayer** | |
 | User Story ID | US 01.02.01 |
 | Description | As a player, I want to be able to collaborate on both public and private tasks with my friends. |
