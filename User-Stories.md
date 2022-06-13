@@ -122,7 +122,7 @@
 | --- | --- |
 | **General** | |
 | User Story ID | US 05.01.01 |
-| Description | As a task, I want to be able to given a specific timer to be completed. |
+| Description | As a task, I want to be given a specific timer for completion. |
 | User Story ID | US 05.01.02 |
 | Description | As a task, I want to be able to be labelled incomplete after the end of the day. |
 | User Story ID | US 05.01.03 |
