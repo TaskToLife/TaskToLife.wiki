@@ -5,7 +5,7 @@
 | User Story ID | US 01.01.01 |
 | Description | As a player, I want to be able to see other players' profiles so that I can see their current public tasks, Friends list, progress plant's growth, total experience points, their level, and public task history. |
 | User Story ID | US 01.01.02 |
-| Description | As a player, I want to be able to see how much other players have completed (unique) tasks today and since they installed the application. |
+| Description | As a player, I want to be able to see how much other players have completed (unique/non-repeatable) tasks today and since they installed the application. |
 | User Story ID | US 01.01.03 |
 | Description | As a player, I want to be able to switch a public task into a private task or a private task to a public task after the task has been created. |
 | User Story ID | US 01.01.04 |
