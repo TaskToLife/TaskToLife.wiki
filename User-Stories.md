@@ -50,7 +50,7 @@
 | Description | As a player, I want to be able to turn off specific or all notifications. |
 | User Story ID | US 01.01.24 |
 | Description | As a player, I want to be able to add a task to do. |
-| User Story ID | US 01.01.12 |
+| User Story ID | US 01.01.25 |
 | Description | As a player, I want to be able to see the list of people who want to friend me and also a list of people who I am waiting to be friended by. |# ## 
 | **Multiplayer** | |
 | User Story ID | US 01.02.01 |
@@ -78,15 +78,15 @@
 | **General** | |
 | User Story ID | US 02.01.01 |
 | Description | As an admin, I want to be able to get access to see private tasks of a player through email verification. |
-| User Story ID | US 02.02.02 |
+| User Story ID | US 02.01.02 |
 | Description | As an admin, I want to be able to review reports from players. |
-| User Story ID | US 02.02.03 |
+| User Story ID | US 02.01.03 |
 | Description | As an admin, I want to be able to remove players from the application. |
-| User Story ID | US 02.02.04 |
+| User Story ID | US 02.01.04 |
 | Description | As an admin, I want to be able to remove experience points. |
-| User Story ID | US 02.02.05 |
+| User Story ID | US 02.01.05 |
 | Description | As an admin, I want to be able to remove public tasks that are inappropriate. |
-| User Story ID | US 02.02.05 |
+| User Story ID | US 02.01.06 |
 | Description | As an admin, I want to be able to send warning emails or any important notifications to specific or all players. |
 
 # Progress Plant
@@ -114,7 +114,7 @@
 | User Story ID | US 04.02.01 |
 | Description | As a search bar, I want to be able to use key words given to find possible players that the player wants to interact with or see. |
 | Task | |
-| User Story ID | US 04.03.01 |
+| User Story ID | US 04.02.02 |
 | Description | As a search bar, I want to be able to use keywords related to the task to find it. |
 
 # Task
